@@ -1,14 +1,12 @@
-## AMLPIC: Cross-Domain Few-Shot Hyperspectral Image Classification
+# AMLPIC: Cross-Domain Few-Shot Hyperspectral Image Classification
 
-This repository contains the official implementation of the paper:  
-*"Adaptive Meta-Learning with Physics-Informed Constraints for Few-Shot Cross-Domain Hyperspectral Image Classification"* (AMLPIC)
+This repository contains the official implementation of the paper:
 
----
+*"Adaptive Meta-Learning with Physics-Inspired Spectral Smoothness Regularization for Few-Shot Cross-Domain Hyperspectral Image Classification"* (AMLPIC)
 
 ## Overview
 
-This project proposes a meta-learning framework that integrates physics-informed regularization, adaptive weighting, and adversarial domain alignment for cross-domain few-shot hyperspectral image (HSI) classification. The framework embeds a physics-informed loss derived from spectral absorption equations into MAML inner-loop gradient updates, guiding the adaptation process toward physically plausible spectral variations.
-
+Cross-domain few-shot hyperspectral image (HSI) classification remains challenging due to domain shift, neglected spectral priors, and suppressed weak boundary signals. We propose AMLPIC, a meta-learning framework with physics-inspired spectral smoothness regularization. To extract weak boundary signals, we design a task-specific dual-branch extractor, where SSFTT captures local spatial context and Mamba models long-range spectral dependencies. A physics-inspired smoothness loss, inspired by the radiative transfer equation, is embedded into MAML inner-loop updates to protect weak boundary signals. It is dynamically modulated by an adaptive weighting agent, alongside an adversarial discriminator that aligns cross-domain features. This unified mechanism preserves weak signals and ensures cross-domain stability. On four unseen target domains under 5-way 5-shot, AMLPIC achieves state-of-the-art results on Pavia Centre (PC), Botswana (Bot), and HongHu (HH), and a competitive 89.67% on LongKou (LK). Code is available at https://github.com/Strontium-Y/AMLPIC.
 ---
 
 ## Project Structure
